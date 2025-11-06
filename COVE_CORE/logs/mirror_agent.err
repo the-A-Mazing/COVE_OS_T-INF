@@ -1,0 +1,3 @@
+rsync(28060): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(28060): error: froot_open
+rsync(28060): warning: child 28062 exited with status 23

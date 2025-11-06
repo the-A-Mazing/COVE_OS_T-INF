@@ -1,0 +1,104 @@
+[Mon Oct 27 20:52:53 CDT 2025] Starting COVE_CORE mirror...
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+[Mon Oct 27 20:52:53 CDT 2025] Mirror complete.
+[Mon Oct 27 23:19:41 CDT 2025] Starting COVE_CORE mirror...
+rsync(39288): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(39288): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(39288): warning: child 39289 exited with status 23
+[Mon Oct 27 23:19:41 CDT 2025] Mirror complete: COVE Core already up to date.
+[Tue Oct 28 00:35:19 CDT 2025] Starting COVE_CORE mirror...
+rsync(85293): error: /Volumes/COVE_CORE/: (l)stat: No such file or directory
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(85293): warning: child 85294 exited with status 23
+[Tue Oct 28 00:35:19 CDT 2025] Mirror complete: COVE Core already up to date.
+[Tue Oct 28 00:35:30 CDT 2025] Starting COVE_CORE mirror...
+rsync(85360): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(85360): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(85360): warning: child 85361 exited with status 23
+[Tue Oct 28 00:35:30 CDT 2025] Mirror complete: COVE Core already up to date.
+[Fri Oct 31 01:17:07 CDT 2025] Starting COVE_CORE mirror...
+rsync(45357): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(45357): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(45357): warning: child 45358 exited with status 23
+[Fri Oct 31 01:17:07 CDT 2025] Mirror complete: COVE Core already up to date.
+[Fri Oct 31 01:17:20 CDT 2025] Starting COVE_CORE mirror...
+rsync(45403): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(45403): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(45403): warning: child 45404 exited with status 23
+[Fri Oct 31 01:17:20 CDT 2025] Mirror complete: COVE Core already up to date.
+[Fri Oct 31 01:28:08 CDT 2025] Starting COVE_CORE mirror...
+rsync(46072): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(46072): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(46072): warning: child 46073 exited with status 23
+[Fri Oct 31 01:28:08 CDT 2025] Mirror complete: COVE Core already up to date.
+[Sat Nov 01 21:21:06 CDT 2025] Starting COVE_CORE mirror...
+rsync(951): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(951): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  6020 bytes/sec
+total size is 0  speedup is 0.00
+rsync(951): warning: child 954 exited with status 23
+[Sat Nov 01 21:21:07 CDT 2025] Mirror complete: COVE Core already up to date.
+[Sat Nov 01 21:36:32 CDT 2025] Starting COVE_CORE mirror...
+rsync(1098): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(1098): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  7615 bytes/sec
+total size is 0  speedup is 0.00
+rsync(1098): warning: child 1101 exited with status 23
+[Sat Nov 01 21:36:33 CDT 2025] Mirror complete: COVE Core already up to date.
+[Sat Nov 01 22:42:00 CDT 2025] Starting COVE_CORE mirror...
+rsync(1053): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(1053): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(1053): warning: child 1054 exited with status 23
+[Sat Nov 01 22:42:00 CDT 2025] Mirror complete: COVE Core already up to date.
+[Tue Nov 04 16:41:54 CST 2025] Starting COVE_CORE mirror...
+rsync(1272): error: open /Volumes/COVE_CORE/: Permission denied
+rsync(1272): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(1272): warning: child 1274 exited with status 23
+[Tue Nov 04 16:41:54 CST 2025] Mirror complete: COVE Core already up to date.
+[Wed Nov 05 23:31:40 CST 2025] Starting COVE_CORE mirror...
+rsync(28420): error: open /Volumes/COVE_CORE/: Operation not permitted
+rsync(28420): error: froot_open
+Transfer starting: 0 files
+
+sent 95 bytes  received 20 bytes  1150k bytes/sec
+total size is 0  speedup is 0.00
+rsync(28420): warning: child 28421 exited with status 23
+[Wed Nov 05 23:31:40 CST 2025] Mirror complete: COVE Core already up to date.

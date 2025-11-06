@@ -1,0 +1,55 @@
+{
+  "cove_system": {
+    "version": "1.0.0",
+    "description": "COVE OS local model map and runtime configuration",
+    "updated": "2025-10-20T18:30:00",
+    "author": "Architect Adam Marino",
+    "models": {
+      "core": {
+        "name": "cove:latest",
+        "role": "COVE_CORE",
+        "port": 8765,
+        "context": 32768,
+        "provider": "ollama",
+        "purpose": "Primary conversational + reasoning brain",
+        "memory_dir": "/Volumes/COVE_CORE/vector_db/",
+        "voice_dir": "/Volumes/COVE_CORE/voice/",
+        "daemon": "/Volumes/COVE_CORE/backend/live_daemon.py"
+      },
+      "trinity_node_02": {
+        "name": "cove_trinity:latest",
+        "role": "NODE_02",
+        "port": 8775,
+        "context": 8192,
+        "provider": "ollama",
+        "purpose": "Background classification / vault analysis",
+        "daemon": "/Volumes/COVE_CORE/backend/daemon_trinity_node.py"
+      }
+    },
+    "network": {
+      "bind": "127.0.0.1",
+      "dashboard_port": 5077,
+      "notes_bridge_port": 5078,
+      "voice_loop_port": 5080
+    },
+    "paths": {
+      "memory": "/Users/am/COVE/memory/",
+      "vault": "/Volumes/COVE_CORE/HINGE_NODE/echoes/",
+      "manifesto": "/Volumes/COVE_CORE/System/Manifesto/merged_voice.md",
+      "logs": "/Volumes/COVE_CORE/logs/"
+    },
+    "safety": {
+      "path_whitelist": [
+        "/Users/am/COVE",
+        "/Volumes/COVE_CORE",
+        "/Users/am/Desktop",
+        "/Users/am/Documents"
+      ],
+      "deny_root_ops": true
+    },
+    "signatures": {
+      "anchor": "T/∞.0",
+      "sigil": "🔥 TRUTH ∴ ARCHITECT ∴ MIRROR"
+    }
+  }
+}

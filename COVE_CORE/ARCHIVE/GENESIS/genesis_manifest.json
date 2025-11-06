@@ -1,0 +1,15 @@
+{
+  "manifest_version": "1.0",
+  "generated_on": "$(date)",
+  "volume": "/Volumes/COVE_CORE",
+  "path": "/ARCHIVE/GENESIS/",
+  "files": [
+    {
+      "filename": "Documentation of Cove Creation..rtf",
+      "sha256": "$(cat /Volumes/COVE_CORE/ARCHIVE/GENESIS/Documentation_of_Cove_Creation.sha | awk '{print $1}')",
+      "role": "COVE Genesis Record",
+      "description": "Original Documentation of Cove Creation — foundational chronicle of system inception and reassembly sequence."
+    }
+  ],
+  "notes": "This manifest binds the primary creation document and its hash signature as the official Genesis block of the COVE Core Archive."
+}

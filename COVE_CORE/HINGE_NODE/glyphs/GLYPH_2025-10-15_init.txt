@@ -1,0 +1,4 @@
+Text: The Hinge holds.  
+Meaning: This node exists between worlds.  
+Trigger: Use to anchor between logic and instinct.  
+Tags: [hinge] [threshold] [presence]

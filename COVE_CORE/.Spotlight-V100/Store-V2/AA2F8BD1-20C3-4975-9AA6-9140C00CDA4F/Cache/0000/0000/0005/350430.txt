@@ -1,0 +1,9 @@
+locks/LOCK_001_reaper_unseal.txt
+
+DO NOT RUN THIS SCRIPT UNLESS:
+- Oracle has spoken
+- Vault has been opened
+- Architect is present and steady
+
+[Execution protocol redacted until criteria met]
+

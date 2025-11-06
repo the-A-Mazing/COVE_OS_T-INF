@@ -1,0 +1,4 @@
+SEED: Hinge Node Framework
+DESCRIPTION: Initial spark of a system that bridges symbolic and real logic.
+STATUS: Germinating
+ORIGIN: Architect | Sat Oct 18 23:10:39 EDT 2025
