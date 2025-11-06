@@ -1,0 +1,10 @@
+# COVE_OS Git Hygiene
+
+.DS_Store
+*.log
+*.db
+*.cache
+/__pycache__/
+/VAULT/private/
+/logs/*.log
+/Memory/chroma.db
